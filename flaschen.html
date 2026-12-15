@@ -276,7 +276,7 @@
 
       <p class="kicker">Roonburg</p>
       <h1>Flaschen</h1>
-      <p class="intro">Flaschen, Fässchen, Champagner und Softdrinks im gleichen Stil wie deine Longdrink-Seite — jeweils mit eigenem Bild.</p>
+      <p class="intro">Flaschen, Fässchen, Champagner, Sekt und Softdrinks für die ganze Crew.</p>
     </section>
 
     <div class="top-actions">
@@ -291,7 +291,7 @@
       <button class="filter-btn" type="button" data-category="GIN">Gin</button>
       <button class="filter-btn" type="button" data-category="WHISKY">Whisky</button>
       <button class="filter-btn" type="button" data-category="LIKÖR">Likör</button>
-      <button class="filter-btn" type="button" data-category="CHAMPAGNER">Champagner</button>
+      <button class="filter-btn" type="button" data-category="CHAMPAGNER">Champagner &amp; Sekt</button>
       <button class="filter-btn" type="button" data-category="FASS">Fass</button>
       <button class="filter-btn" type="button" data-category="SOFTDRINKS">Softdrinks</button>
     </nav>
@@ -500,7 +500,7 @@
               <div class="bottle-price">${item.price}</div>
             </div>
             <div class="bottle-meta">
-              <span class="pill">${item.category}</span>
+              <span class="pill">${item.id === "freixenet-cava" ? "SEKT / CAVA" : item.category}</span>
               <span class="pill">${item.liter} Liter</span>
             </div>
           </div>

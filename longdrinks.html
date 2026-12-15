@@ -254,8 +254,8 @@
             "price": "7,00 €"
       },
       {
-            "id": "vodka-cranberry (Cocktailbar)",
-            "name": "Vodka Cranberry",
+            "id": "vodka-cranberry",
+            "name": "Vodka Cranberry (Cocktailbar)",
             "category": "VODKA",
             "price": "7,00 €"
       },
@@ -265,7 +265,7 @@
             "category": "VODKA",
             "price": "7,00 €"
       },
-            {
+      {
             "id": "vodka-tonic",
             "name": "Vodka Tonic",
             "category": "VODKA",
@@ -283,15 +283,12 @@
             "category": "GIN",
             "price": "7,50 €"
       },
-
-
       {
             "id": "rum-cola",
             "name": "Rum Cola",
             "category": "RUM",
             "price": "7,00 €"
       },
-
       {
             "id": "malibu-saft",
             "name": "Malibu - Saft",
@@ -316,26 +313,24 @@
             "category": "WHISKY",
             "price": "7,00 €"
       },
-            {
-            "id": "Jägermeister-e",
+      {
+            "id": "jaegermeister-e",
             "name": "Jägermeister Red Bull",
-            "category": "Sonstiges",
+            "category": "SONSTIGES",
             "price": "8,00 €"
       },
-
       {
             "id": "tequila-soda",
             "name": "Tequila Soda",
             "category": "TEQUILA",
             "price": "7,00 €"
       },
-            {
+      {
             "id": "Lillet",
-            "name": "Lillet Wilberry (Cocktailbar)",
-            "category": "Likör",
-            "price": "7,00 €"
+            "name": "Lillet Wildberry (Cocktailbar)",
+            "category": "SPRITZ",
+            "price": "8,00 €"
       },
-
       {
             "id": "campari-orange",
             "name": "Campari Orange (Cocktailbar)",
@@ -345,7 +340,7 @@
       {
             "id": "aperol-spritz",
             "name": "Aperol Spritz (Cocktailbar)",
-            "category": "Spritz",
+            "category": "SPRITZ",
             "price": "8,00 €"
       },
       {
@@ -354,28 +349,28 @@
             "category": "LIKÖR",
             "price": "7,00 €"
       },
-            {
+      {
             "id": "sarti-lemon",
             "name": "Sarti Lemon Spritz (Cocktailbar)",
-            "category": "Spritz",
+            "category": "SPRITZ",
             "price": "8,00 €"
       },
-                          {
-            "id": "Korn",
+      {
+            "id": "korn-cola",
             "name": "FaKo / Korn Cola (Cocktailbar)",
-            "category": "Spritz",
+            "category": "SONSTIGES",
             "price": "7,00 €"
       },
-            {
-            "id": "imoncello-spritz",
+      {
+            "id": "limoncello-spritz",
             "name": "Limoncello Spritz (Cocktailbar)",
-            "category": "Spritz",
+            "category": "SPRITZ",
             "price": "8,00 €"
       },
-            {
+      {
             "id": "peppino-spritz",
             "name": "Peppino Spritz (Cocktailbar)",
-            "category": "Spritz",
+            "category": "SPRITZ",
             "price": "8,00 €"
       }
 ];
@@ -390,7 +385,7 @@
 
       const visibleDrinks = currentCategory === "ALL"
         ? longdrinks
-        : longdrinks.filter(drink => drink.category === currentCategory);
+        : longdrinks.filter(drink => drink.category.toUpperCase() === currentCategory.toUpperCase());
 
       visibleDrinks.forEach(drink => {
         const row = document.createElement("article");
