@@ -96,7 +96,10 @@
         card.innerHTML = `
           <div class="beer-image-wrap"><img class="beer-image" src="${b.img}" alt="${b.name}"></div>
           <div class="beer-body">
-            <h3 class="beer-name">${b.name}</h3>
+            <div>
+              <h3 class="beer-name">${b.name}</h3>
+              <div style="color: var(--muted); font-size: 0.82rem; font-weight: 700; margin-top: 4px;">${b.liter} l</div>
+            </div>
             <div class="beer-price">${b.price}</div>
           </div>
         `;
